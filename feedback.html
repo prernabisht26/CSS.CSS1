@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet"href="style.css">
+</head>
+
+<body>
+
+    <header>
+    <h1>Feedback Form </h1>
+<nav>
+     <ul>
+         <li><a href="index.html">🏠Home</a></li>
+         <li><a href="profile.html">👤profile</a></li>
+         <li><a href="courses.html">📖courses</a></li>
+         <li><a href="feedback.html">💬Feedback</a></li>
+         <li><a href="grades.html">📊Grades</a></li>
+         <li><a href="contact.html">✉contact</a></li>
+     </ul>
+</nav>
+
+  </header>
+
+<main id="feedback">
+    
+<h2>share your Feedback</h2>
+<P>please fill in the form below to share your through about there courses and the portal.</P>
+
+
+<form>
+
+<label for="name">Name:</label><br>
+<input type="text" id="name" name="name">
+
+<br><br>
+
+<label for="email">Email:</label><br>
+<input type="email" id="email" name="email" placeholder="enter your email">
+
+<br><br>
+
+<label for="phone">phone:</label><br>
+<input type="tel" id="phone" name="phone" placeholder="enter your phone Number">
+
+<br><br>
+<fieldset>
+
+    <legend>Gender</legend>
+
+    <br>
+    <label for="female">Female</label>
+    <input type="radio" id="female" name="gender" value="Female">
+
+    <label for="male">Male</label>
+    <input type="radio" id="male" name="gender" value="Male">
+
+    <label for="other">Other</label>
+    <input type="radio" id="other" name="gender" value="Other">
+    </fieldset>
+
+
+<label for=" Select course">Select Course:</label>
+<select id="Select course" name=" Select course">
+    <option value="html">HTML</option>
+    <option value="css">CSS</option>
+    <option value="sql">SQL</option>
+</select>
+<br>
+<br>
+<label for="Feedback">Your Feedback :</label><br>
+<textarea id="Feedback" name="Feedback" rows="3" cols="30" placeholder="enter your feedback"></textarea>
+
+
+<br>
+<br>
+<label for="Rate of portal">Rate the portal</label>
+    <select id="rating" name="rating">
+    <option>5-excelent</option>
+    <option >4-Very good</option>
+    <option">3-Good</option>
+    <option >2-Fair</option>
+    <option >1-Poor</option>
+     </select>
+
+<br>
+<input type="checkbox" id="subscribe" name="subscribe">
+<label for="subscribe">Subscribe to newsletters and updates</label>
+<br>
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+
+
+</form>
+<hr>
+</main>
+<footer>
+<p>&copy;2026 student portal.All right reserved.</p>
+</footer>
+
+</body>
+</html>
